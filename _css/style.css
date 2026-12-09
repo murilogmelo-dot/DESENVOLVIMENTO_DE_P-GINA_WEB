@@ -1,0 +1,21 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #e8f0fe;
+            margin: 0;
+            padding: 30px;
+        }
+
+        fieldset {
+            background-color: white;
+            max-width: 450px;
+            margin: auto;
+            padding: 25px;
+            border: 2px solid #4a90e2;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2463a6;
+        }
